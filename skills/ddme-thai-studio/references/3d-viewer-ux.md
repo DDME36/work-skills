@@ -1,12 +1,12 @@
 # 3D WebGL2 (Three.js) Viewer & UX/UI Standard
 
-Standard for interactive 3D HTML viewers of raw materials, packaging, pallets, and equipment. Pair with `threejs-skills` (`fundamentals`, `geometry`, `materials`, `textures`, `lighting`, `labels`, `interaction`, `animation`) for implementation details.
+Standard for interactive 3D HTML viewers of raw materials, packaging, pallets, and equipment. If available, use the relevant threejs modules from the directory. Use the requested language for all controls.
 
 ## 1. Engine & Packaging Standard
 
-- **Engine:** Always use **Three.js (WebGL2)** — never require WebGPU for shared `.html` viewers (WebGPU fails on `file://`, mobile, and older corporate machines).
-- **Offline single file:** Bundle Three.js + controls into a single self-contained `.html` (no runtime CDN dependencies) so recipients can double-click and open offline anywhere.
-- **Performance ceiling:** Keep per-object geometry smooth yet lean (~1,500–2,500 triangles per bag), use `shadow.mapSize = 1024`, and avoid heavy multi-pass `transmission` on large transparent sleeves so it runs smoothly at 60 FPS on laptops without discrete GPUs.
+- **Engine:** Always use **Three.js (WebGL2)** — never require WebGPU for shared `.html` viewers (WebGL2 is the project compatibility target).
+- **Offline single file:** Bundle Three.js + controls into a single self-contained `.html` (no runtime CDN dependencies) and test offline on target devices.
+- **Performance ceiling:** Keep per-object geometry smooth yet lean (~1,500–2,500 triangles per bag), use `shadow.mapSize = 1024`, and avoid heavy multi-pass `transmission` on large transparent sleeves and measure performance on the target device.
 
 ## 2. Visual Realism & Lighting Craft
 
@@ -22,7 +22,7 @@ Standard for interactive 3D HTML viewers of raw materials, packaging, pallets, a
 
 - **Canvas ≥ 80% of viewport:** The 3D model is the hero. Float only minimal translucent controls — no dark gamer dashboards or nested boxed panels.
 - **Top-left:** Plain title + 1-line spec summary + short interaction hint (no outer box).
-- **Top-right:** Single slim **collapsible** panel (`width: ~230px`) with at most 4–5 real controls in plain Thai:
+- **Top-right:** Single slim **collapsible** panel (`width: ~230px`) with at most 4–5 real controls in the requested language:
   1. Model / comparison switcher (e.g. `แบบ A` · `แบบ B` · `เทียบคู่`).
   2. Primary exploration sliders (e.g. `จำนวนชั้นที่แสดง`, `แยกชั้นดูลาย (Explode)`).
   3. 2–3 essential toggles (`แสดงฟิล์มยืดรัด`, `แสดงป้ายขนาด`).

@@ -1,0 +1,90 @@
+{
+  "reviewed": "2026-12-29",
+  "status": "Optional upstream candidates. Names and documentation reviewed, runtimes unverified. Recheck before installation.",
+  "extensions": [
+    {
+      "id": "ppt",
+      "repo": "hugohe3/ppt-master",
+      "skills": [
+        "ppt-master"
+      ],
+      "title": "Editable PPTX, major slide work",
+      "needs": "Python and upstream requirements.txt",
+      "fallback": "Use an available PPTX tool, or deliver a clearly labelled outline plus notes."
+    },
+    {
+      "id": "excel",
+      "repo": "anthropics/skills",
+      "skills": [
+        "xlsx"
+      ],
+      "title": "Formula-heavy Excel work",
+      "needs": "Python, openpyxl, LibreOffice for recalc",
+      "fallback": "Use the available workbook editor and state how formulas were checked."
+    },
+    {
+      "id": "calc",
+      "repo": "BaratiLab/mechanical-engineering-skills",
+      "skills": [
+        "engineering-calc-report"
+      ],
+      "title": "Traceable calculation reports",
+      "needs": "Python and Pint",
+      "fallback": "Show units, calculations, source, criteria and an independent check."
+    },
+    {
+      "id": "sim",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "skills": [
+        "simpy"
+      ],
+      "title": "Queues, production, buffer and changeover simulation",
+      "needs": "For bundled CLIs check Python 3.10+, uv and SimPy 4.1.2",
+      "fallback": "Use the event table or a bounded deterministic hand check."
+    },
+    {
+      "id": "cad",
+      "repo": "BaratiLab/mechanical-engineering-skills",
+      "skills": [
+        "cadsmith-text-to-cad"
+      ],
+      "title": "Dimensioned components and STEP/STL verification",
+      "needs": "Python, CadQuery, trimesh, SciPy, rtree, matplotlib",
+      "fallback": "List missing dimensions or prepare a conceptual sketch."
+    },
+    {
+      "id": "viewer",
+      "repo": "cloudai-x/threejs-skills",
+      "skills": [
+        "threejs-fundamentals",
+        "threejs-geometry",
+        "threejs-materials",
+        "threejs-lighting",
+        "threejs-interaction"
+      ],
+      "title": "Interactive WebGL2 equipment and packaging",
+      "needs": "Three.js, offline bundling and a WebGL2 browser",
+      "fallback": "Use the bundled viewer guide. Do not promise a functioning viewer without testing it."
+    },
+    {
+      "id": "motion",
+      "repo": "cloudai-x/threejs-skills",
+      "skills": [
+        "threejs-animation"
+      ],
+      "title": "Additional motion controls for 3D",
+      "needs": "Three.js and target browser",
+      "fallback": "Describe the intended motion. Label untested output."
+    },
+    {
+      "id": "edit",
+      "repo": "blader/humanizer",
+      "skills": [
+        "humanizer"
+      ],
+      "title": "Optional second opinion on long English prose",
+      "needs": "Read-only editing guidance",
+      "fallback": "Use the built-in English guide. Avoid a duplicate rewrite."
+    }
+  ]
+}

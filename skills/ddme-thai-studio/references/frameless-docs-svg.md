@@ -32,7 +32,7 @@ Combines the **Subtractive Layout Rule** (no unnecessary boxes or meta-chrome) w
 
 ## 3. Google Fonts Loading & Print PDF Safety
 
-Include Google Fonts in `<head>` for web viewing, and keep offline system fallback in the stack:
+For an online design with remote assets allowed, include Google Fonts in `<head>` for web viewing, and keep offline system fallback in the stack:
 
 ```html
 <!-- Pick ONE family matching the job -->
@@ -41,7 +41,7 @@ Include Google Fonts in `<head>` for web viewing, and keep offline system fallba
 ```
 
 - Always declare `font-variant-numeric: tabular-nums;` on tables, KPIs, and chart labels.
-- Print A4 Landscape (`@page { size: A4 landscape; margin: 7mm 9mm; }`) with `print-color-adjust: exact;`.
+- For wide reports, consider A4 Landscape (`@page { size: A4 landscape; margin: 7mm 9mm; }`) with `print-color-adjust: exact;`.
 
 ## 4. Inline SVG Chart & Diagram Craft
 
@@ -54,5 +54,7 @@ Include Google Fonts in `<head>` for web viewing, and keep offline system fallba
 - **Complexity budget:** Target ≤ 9 primary nodes per diagram. If more, split into two diagrams.
 - **Explainer mode (`examples/process-flow-frameless.svg`):** Draw recognizable real-world silhouettes (pallet stack with legs & stretch wrap, funnel hopper, sealed drums, melting tanks) with smooth Bezier curves and a clean horizontal legend row at the bottom.
 - **Formal mode (`examples/formal-flow-single-accent.svg`):** Use crisp `rx="4"` geometry, 90° orthogonal connectors, and highlight only 1–2 focal nodes in `#1B365D` (`#EEF2F7` fill); keep everything else neutral.
-- **Line semantics:** Distinguish solid main flow, dashed open/TBD scope, dashed manual/aux branch, and dashed return loop — always include a graphical line legend and `ผังแนวคิด · ไม่ตามมาตราส่วน` when not to scale.
+- **Line semantics:** Distinguish solid main flow, dashed open/TBD scope, dashed manual/aux branch, and dashed return loop — when line styles vary include a graphical legend. Use the localized equivalent of `ผังแนวคิด · ไม่ตามมาตราส่วน` when not to scale.
 - **Zero collisions:** Always draw connectors before nodes, add white mask rects behind text that crosses a line, and keep SVG text readable (`>= 9px` in wide `1020px` viewBox, `>= 12px` in compact embeds).
+
+For offline assets use local or permitted embedded fonts. Keep SVG labels and legends in the requested language. A diagram marked “Concept only · Not to scale” can communicate layout. It cannot establish a clearance. Label shares with their actual denominators. Preserve site safety and brand color conventions.

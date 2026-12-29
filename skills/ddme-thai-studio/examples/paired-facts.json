@@ -1,0 +1,22 @@
+[
+  {
+    "id": "01",
+    "th": "HP-01 เครื่องผสมรอวัตถุดิบ 2 จาก 4 ครั้ง รวม 90 วินาที",
+    "en": "HP-01 The mixer waited for material during 2 of 4 pallet changes, for a total of 90 s."
+  },
+  {
+    "id": "02",
+    "th": "ครั้งที่รอนานที่สุด 60 วินาที",
+    "en": "The longest wait was 60 seconds."
+  },
+  {
+    "id": "vendor",
+    "th": "ผู้ขายระบุว่าป้อนได้สูงสุด 120 ถุง/ชม. เฉพาะวัตถุดิบแห้ง",
+    "en": "The vendor quotes up to 120 bags/h for dry material only."
+  },
+  {
+    "id": "rev",
+    "th": "Rev. 2 อัตราป้อนที่คาดว่าใช้ได้ 24 กก./นาที",
+    "en": "Rev. 2 Estimated feed rate 24 kg/min."
+  }
+]
