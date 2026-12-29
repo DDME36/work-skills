@@ -1,0 +1,44 @@
+<svg viewBox="0 0 540 226" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ตัวอย่างกราฟแท่งสเกลจริงฐานศูนย์แบบไร้กรอบ (ข้อมูลสมมติ)">
+  <style>
+    text { font-family: 'Bai Jamjuree', 'Noto Sans Thai', 'Tahoma', sans-serif; font-variant-numeric: tabular-nums; }
+  </style>
+  <!-- Sample data only · Baseline y=184, 45 units = 148 px (3.289 px/unit), reference 40 = y 52.4 -->
+  <line x1="38" y1="184" x2="520" y2="184" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="38" y1="52.4" x2="520" y2="52.4" stroke="#b42318" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="520" y="45" fill="#b42318" font-size="10" font-weight="700" text-anchor="end">เกณฑ์อ้างอิง: 1 พาเลท = 40 ถุง</text>
+
+  <text x="30" y="187" fill="#64748b" font-size="10" text-anchor="end">0</text>
+  <text x="30" y="121" fill="#64748b" font-size="10" text-anchor="end">20</text>
+  <text x="30" y="55.5" fill="#b42318" font-size="10" font-weight="700" text-anchor="end">40</text>
+
+  <!-- Sample Mat A: 28 + 1 -->
+  <rect x="76" y="91.9" width="64" height="92.1" fill="#162d45"/>
+  <rect x="76" y="87.6" width="64" height="3.3" fill="#24568a"/>
+  <text x="108" y="142" fill="#ffffff" font-size="11.5" font-weight="700" text-anchor="middle">28 เต็ม</text>
+  <text x="108" y="79" fill="#24568a" font-size="10" font-weight="700" text-anchor="middle">+1 แบ่ง (เก็บ 15 กก.)</text>
+  <text x="108" y="203" fill="#162d45" font-size="11.5" font-weight="700" text-anchor="middle">Mat A</text>
+  <text x="108" y="218" fill="#64748b" font-size="9.5" text-anchor="middle">710 กก. · เหลือ 11</text>
+
+  <!-- Sample Mat B: 44 (Over reference) -->
+  <rect x="194" y="39.3" width="64" height="144.7" fill="#b3561e"/>
+  <text x="226" y="116" fill="#ffffff" font-size="11.5" font-weight="700" text-anchor="middle">44 เต็ม</text>
+  <text x="226" y="30" fill="#b3561e" font-size="10" font-weight="700" text-anchor="middle">ไม่มีเศษ (+4 เกิน)</text>
+  <text x="226" y="203" fill="#162d45" font-size="11.5" font-weight="700" text-anchor="middle">Mat B</text>
+  <text x="226" y="218" fill="#b3561e" font-size="9.5" font-weight="700" text-anchor="middle">1,100 กก. · พอดี</text>
+
+  <!-- Sample Mat C: 10 + 1 -->
+  <rect x="312" y="151.1" width="64" height="32.9" fill="#4f6478"/>
+  <rect x="312" y="146.8" width="64" height="3.3" fill="#24568a"/>
+  <text x="344" y="171" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle">10 เต็ม</text>
+  <text x="344" y="138" fill="#24568a" font-size="10" font-weight="700" text-anchor="middle">+1 แบ่ง (เก็บ 8 กก.)</text>
+  <text x="344" y="203" fill="#162d45" font-size="11.5" font-weight="700" text-anchor="middle">Mat C</text>
+  <text x="344" y="218" fill="#64748b" font-size="9.5" text-anchor="middle">212 กก. · เหลือ 29</text>
+
+  <!-- Sample Mat D: 18 + 1 -->
+  <rect x="430" y="124.8" width="64" height="59.2" fill="#162d45"/>
+  <rect x="430" y="120.5" width="64" height="3.3" fill="#24568a"/>
+  <text x="462" y="158" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">18 เต็ม</text>
+  <text x="462" y="112" fill="#24568a" font-size="10" font-weight="700" text-anchor="middle">+1 แบ่ง (เก็บ 7 กก.)</text>
+  <text x="462" y="203" fill="#162d45" font-size="11.5" font-weight="700" text-anchor="middle">Mat D</text>
+  <text x="462" y="218" fill="#64748b" font-size="9.5" text-anchor="middle">468 กก. · เหลือ 21</text>
+</svg>

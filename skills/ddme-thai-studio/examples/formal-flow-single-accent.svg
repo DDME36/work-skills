@@ -1,0 +1,73 @@
+<svg viewBox="0 0 1020 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ตัวอย่างผังระบบโทนทางการไร้กรอบ สีเน้นเดียว (ข้อมูลสมมติ)">
+  <style>
+    text { font-family: 'Sarabun', 'Noto Sans Thai', 'Tahoma', sans-serif; }
+  </style>
+  <defs>
+    <marker id="f1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M1,1.5 L9,5 L1,8.5 Z" fill="#0f1f33"/></marker>
+    <marker id="f2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M1,1.5 L9,5 L1,8.5 Z" fill="#1b365d"/></marker>
+    <marker id="f3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M1,1.5 L9,5 L1,8.5 Z" fill="#64748b"/></marker>
+  </defs>
+
+  <path d="M 152 146 L 194 146" fill="none" stroke="#0f1f33" stroke-width="1.7" marker-end="url(#f1)"/>
+  <path d="M 374 146 L 424 146" fill="none" stroke="#0f1f33" stroke-width="1.7" marker-end="url(#f1)"/>
+  <path d="M 488 64 L 488 102" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#f3)"/>
+  <text x="500" y="87" fill="#475569" font-size="9.5" font-weight="700">เติม 40 กก.</text>
+
+  <path d="M 244 190 L 244 242 L 160 242" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#f3)"/>
+  <text x="206" y="233" fill="#64748b" font-size="9.2" font-weight="700" text-anchor="middle">ถุงเปล่า</text>
+
+  <path d="M 552 146 L 594 146 L 594 104 L 638 104" fill="none" stroke="#1b365d" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#f2)"/>
+  <path d="M 594 146 L 594 194 L 638 194" fill="none" stroke="#1b365d" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#f2)"/>
+  <rect x="562" y="135" width="64" height="21" rx="2" fill="#eef2f7" stroke="#1b365d" stroke-width="1"/>
+  <text x="594" y="149" fill="#1b365d" font-size="9.2" font-weight="700" text-anchor="middle">ท่อลำเลียง</text>
+
+  <path d="M 812 104 L 848 104 L 848 146 L 882 146" fill="none" stroke="#0f1f33" stroke-width="1.6" marker-end="url(#f1)"/>
+  <path d="M 812 194 L 848 194 L 848 146" fill="none" stroke="#0f1f33" stroke-width="1.6"/>
+
+  <path d="M 936 184 L 936 282 L 296 282 L 296 194" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#f3)"/>
+  <rect x="492" y="271" width="290" height="22" fill="#ffffff"/>
+  <text x="637" y="286" fill="#475569" font-size="9.8" font-weight="700" text-anchor="middle">ถังว่างแล้ว → เริ่มรอบใหม่ได้ (รอถังว่างก่อนเติม)</text>
+
+  <rect x="16" y="106" width="136" height="80" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="84" y="140" fill="#0f1f33" font-size="11.5" font-weight="700" text-anchor="middle">1. พาเลทวัตถุดิบ A–D</text>
+  <text x="84" y="159" fill="#64748b" font-size="9.2" text-anchor="middle">40 ถุง/พาเลท · ฟิล์มยืดรัด</text>
+
+  <rect x="198" y="102" width="176" height="88" rx="4" fill="#eef2f7" stroke="#1b365d" stroke-width="2"/>
+  <text x="286" y="135" fill="#1b365d" font-size="11.8" font-weight="700" text-anchor="middle">2. เครื่องยก/ตัดถุง ×1</text>
+  <text x="286" y="154" fill="#334155" font-size="9.5" text-anchor="middle">รับวัตถุดิบ A–D ทั้งหมด</text>
+  <text x="286" y="172" fill="#1b365d" font-size="9.5" font-weight="700" text-anchor="middle">ถุงเต็ม 100 ใบ/รอบ</text>
+
+  <rect x="372" y="16" width="232" height="48" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="488" y="37" fill="#0f1f33" font-size="10.2" font-weight="700" text-anchor="middle">คนตวงเติมจากถังเก็บ 3 ใบ</text>
+  <text x="488" y="52" fill="#64748b" font-size="8.8" text-anchor="middle">ตัวอย่าง: เศษเก็บ 30 กก.</text>
+
+  <rect x="428" y="106" width="124" height="80" rx="4" fill="#ffffff" stroke="#0f1f33" stroke-width="1.4"/>
+  <text x="490" y="142" fill="#0f1f33" font-size="11.5" font-weight="700" text-anchor="middle">3. Hopper</text>
+  <text x="490" y="160" fill="#64748b" font-size="9.2" text-anchor="middle">1 ตัว · รับหลัก</text>
+
+  <rect x="642" y="68" width="170" height="72" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="727" y="96" fill="#0f1f33" font-size="11.5" font-weight="700" text-anchor="middle">4. Tank A · 2,000 ลิตร</text>
+  <text x="727" y="114" fill="#64748b" font-size="9.2" text-anchor="middle">กระบวนการ 2.0 + ถ่าย 0.5 ชม.</text>
+  <text x="727" y="129" fill="#0f1f33" font-size="9.2" font-weight="700" text-anchor="middle">รวม 2.5 ชม./รอบ</text>
+
+  <rect x="642" y="158" width="170" height="72" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="727" y="186" fill="#0f1f33" font-size="11.5" font-weight="700" text-anchor="middle">4. Tank B · 2,000 ลิตร</text>
+  <text x="727" y="204" fill="#64748b" font-size="9.2" text-anchor="middle">กระบวนการ 2.0 + ถ่าย 0.5 ชม.</text>
+  <text x="727" y="219" fill="#0f1f33" font-size="9.2" font-weight="700" text-anchor="middle">รวม 2.5 ชม./รอบ</text>
+
+  <rect x="886" y="110" width="100" height="72" rx="4" fill="#f8fafc" stroke="#0f1f33" stroke-width="1.4"/>
+  <text x="936" y="142" fill="#0f1f33" font-size="11.2" font-weight="700" text-anchor="middle">5. ถังว่าง?</text>
+  <text x="936" y="160" fill="#64748b" font-size="9" text-anchor="middle">พร้อมรอบถัดไป</text>
+
+  <rect x="16" y="220" width="140" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="86" y="239" fill="#0f1f33" font-size="10" font-weight="700" text-anchor="middle">จุดทิ้งถุงเปล่า</text>
+  <text x="86" y="254" fill="#64748b" font-size="8.8" text-anchor="middle">แยกทิ้งนอกถัง</text>
+
+  <line x1="16" y1="322" x2="46" y2="322" stroke="#0f1f33" stroke-width="1.8"/>
+  <text x="54" y="326" fill="#475569" font-size="9.5">ถุงเต็ม</text>
+  <line x1="114" y1="322" x2="144" y2="322" stroke="#1b365d" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <text x="152" y="326" fill="#475569" font-size="9.5">ท่อลำเลียง (ยังไม่สรุป)</text>
+  <line x1="292" y1="322" x2="322" y2="322" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="330" y="326" fill="#475569" font-size="9.5">คนตวงเติม / ถุงเปล่า / วนรอบ</text>
+  <text x="986" y="326" fill="#94a3b8" font-size="9" text-anchor="end">ผังแนวคิด · ไม่ตามมาตราส่วน</text>
+</svg>
